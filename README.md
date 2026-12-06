@@ -1,17 +1,22 @@
-# flutter_run_tracker_app
+# Run Tracker 🏃
 
-A new Flutter project.
+แอปพลิเคชันบันทึกการวิ่ง บันทึกได้ว่าวิ่งที่ไหน วิ่งกับใคร และระยะทางเท่าไร
 
-## Getting Started
+## Features
+- หน้า Splash Screen
+- หน้าแสดงรายการวิ่งทั้งหมด
+- หน้าเพิ่มรายการวิ่ง
+- หน้าแก้ไข / ลบรายการวิ่ง
 
-This project is a starting point for a Flutter application.
+## Tools
+- Flutter / Dart
+- Supabase (Database + Storage)
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<table>
+  <tr>
+    <td><img width="250" alt="Splash" src="https://github.com/user-attachments/assets/79048e34-5905-4b3f-bd05-0e0ab57f1088" /></td>
+    <td><img width="250" alt="Show All Run" src="https://github.com/user-attachments/assets/b905dab0-f758-45dc-a60f-1e2a972add45" /></td>
+  </tr>
+</table>
